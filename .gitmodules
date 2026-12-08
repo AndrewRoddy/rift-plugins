@@ -34,3 +34,6 @@
 [submodule "rift-formatter"]
 	path = rift-formatter
 	url = https://github.com/AndrewRoddy/rift-formatter
+[submodule "rift-indent"]
+	path = rift-indent
+	url = https://github.com/AndrewRoddy/rift-indent
