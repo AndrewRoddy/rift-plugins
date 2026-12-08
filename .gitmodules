@@ -22,3 +22,6 @@
 [submodule "rift-drewgo-theme"]
 	path = rift-drewgo-theme
 	url = https://github.com/AndrewRoddy/rift-drewgo-theme
+[submodule "rift-term-scroll"]
+	path = rift-term-scroll
+	url = https://github.com/AndrewRoddy/rift-term-scroll
