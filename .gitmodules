@@ -31,3 +31,6 @@
 [submodule "rift-jumplist"]
 	path = rift-jumplist
 	url = https://github.com/AndrewRoddy/rift-jumplist
+[submodule "rift-formatter"]
+	path = rift-formatter
+	url = https://github.com/AndrewRoddy/rift-formatter
