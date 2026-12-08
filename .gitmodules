@@ -28,3 +28,6 @@
 [submodule "rift-rerun"]
 	path = rift-rerun
 	url = https://AndrewRoddy/rift-rerun
+[submodule "rift-jumplist"]
+	path = rift-jumplist
+	url = https://github.com/AndrewRoddy/rift-jumplist
