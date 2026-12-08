@@ -25,3 +25,6 @@
 [submodule "rift-term-scroll"]
 	path = rift-term-scroll
 	url = https://github.com/AndrewRoddy/rift-term-scroll
+[submodule "rift-rerun"]
+	path = rift-rerun
+	url = https://AndrewRoddy/rift-rerun
