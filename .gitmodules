@@ -37,3 +37,6 @@
 [submodule "rift-indent"]
 	path = rift-indent
 	url = https://github.com/AndrewRoddy/rift-indent
+[submodule "rift-flipcase"]
+	path = rift-flipcase
+	url = https://github.com/AndrewRoddy/rift-flipcase
