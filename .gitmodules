@@ -40,3 +40,6 @@
 [submodule "rift-flipcase"]
 	path = rift-flipcase
 	url = https://github.com/AndrewRoddy/rift-flipcase
+[submodule "rift-censor"]
+	path = rift-censor
+	url = https://github.com/AndrewRoddy/rift-censor
